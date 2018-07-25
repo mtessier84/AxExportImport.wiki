@@ -52,13 +52,13 @@ The scripts perform the following operations:
 * Updates DATAAREAIDLITERAL value
 * Updates PARTITIONIDLITERAL value
 * Truncate Tables
-* EventInbox
-* SysDatabaseLog
-* SysExceptionTable
-* SysClientSessions
-* SysServerSessions
-* SysServerConfig
-* SysClusterConfig
+  - EventInbox
+  - SysDatabaseLog
+  - SysExceptionTable
+  - SysClientSessions
+  - SysServerSessions
+  - SysServerConfig
+  - SysClusterConfig
 * Delete Batch Jobs with status ENDED or CANCELED
 * Set all Batch Jobs status to WITHHOLD
 * Update Admin user
